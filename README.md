@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 👋 { Namaste }, I'm Twisha!<br><br>**Future IT Professional | Developer**<br><br>🎓 Pursuing my B.Tech in IT <br>🚀 Exploring the world of **CyberSecurity** & **Machine Learning**<br>📫 Reach out to me for collaborations!<br><br>**Connect with me** [https://www.linkedin.com/in/twishapatel19] 
+# 👋 { Namaste }, I'm Twisha!<br><br>**Future IT Professional | Developer**<br><br>🎓 Pursuing my B.Tech in IT <br>🚀 Exploring the world of **CyberSecurity** & **Machine Learning**<br>📫 Reach out to me for collaborations!<br><br>
 
 
 ## 🌐 Socials:
